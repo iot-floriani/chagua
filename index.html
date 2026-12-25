@@ -1,23 +1,39 @@
 <!doctype html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#08752f">
-<meta name="description" content="CHAGUA — Scegli bene. Vivi meglio. Il nostro negozio online è in preparazione. A presto!">
-<title>CHAGUA — A presto!</title>
-<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<style>
-*{box-sizing:border-box}
-html,body{margin:0;min-height:100%;background:#fff}
-main{width:100%;display:flex;justify-content:center}
-main img{display:block;width:100%;height:auto;max-width:1536px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="CHAGUA — Stiamo preparando qualcosa di nuovo. Scegli bene. Vivi meglio.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CHAGUA — A presto!">
+  <meta property="og:description" content="Il negozio CHAGUA è in preparazione. Presto troverai una selezione di prodotti pensata per semplificare la vita quotidiana.">
+  <meta property="og:image" content="https://chagua.it/chagua-presto.webp">
+  <title>CHAGUA — A presto!</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" as="image" href="chagua-presto.webp">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100vh; display: flex; align-items: center;
+      justify-content: center; padding: 18px; background: #f5f7f9;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    main { width: min(100%, 1440px); margin: 0 auto; line-height: 0; }
+    .coming-soon { display: block; width: 100%; height: auto; border: 0; }
+    @media (max-width: 600px) {
+      body { padding: 0; background: #fff; }
+      main { width: 100%; }
+    }
+  </style>
 </head>
 <body>
-<main>
-  <img src="chagua-presto.webp" alt="CHAGUA — Scegli bene. Vivi meglio. Stiamo preparando qualcosa di nuovo.">
-</main>
+  <main>
+    <img class="coming-soon" src="chagua-presto.webp"
+      alt="CHAGUA — Stiamo preparando qualcosa di nuovo. Il negozio online è in preparazione."
+      width="1671" height="941" fetchpriority="high">
+  </main>
 </body>
 </html>
