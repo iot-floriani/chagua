@@ -1,0 +1,11 @@
+CHAGUA — pagina di cortesia aggiornata
+
+Contenuto:
+- index.html
+- chagua-presto.webp
+- favicon.png
+- apple-touch-icon.png
+
+Sostituire nella root del repository GitHub Pages i file omonimi con quelli di questo pacchetto.
+La pagina continua a usare un'unica immagine responsive a tutta larghezza.
+Colori aggiornati: verde, bianco e rosso. Rimossi i vecchi riferimenti blu/arancio e il simbolo della borsetta con spunta.
